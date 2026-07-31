@@ -74,4 +74,5 @@ Berikut adalah kumpulan solusi kode yang ditulis oleh Huga Ghaisan Syahputra:
 - CodeForces: Codeforces Round 828 (Div 3.) - Even/Odd Increments: https://codeforces.com/problemset/problem/1744/B
 - CodeForces: Codeforces Round 984 (Div 3.) - Startup: https://codeforces.com/problemset/problem/2036/B
 - CodeForces: Codeforces Round 192 (Div 1.) - Biridian Forest: https://codeforces.com/problemset/problem/329/B/
+- CodeForces: Codeforces Round 215 (Div 2.) - Sereja & Suffixes: https://codeforces.com/problemset/problem/368/B
 - CodeForces: Experimental Educational Round: VolBIT Formulas Blitz - Selection of Personnel: https://codeforces.com/problemset/problem/630/F
