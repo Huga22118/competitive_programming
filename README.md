@@ -69,6 +69,7 @@ Berikut adalah kumpulan solusi kode yang ditulis oleh Huga Ghaisan Syahputra:
 - TLX: ICPC Jakarta 2025 - Burning Blocks: https://tlx.toki.id/problems/icpc-jakarta-2025/B
 - TLX: IMPACT 6.0 Final - Double Double U: https://tlx.toki.id/problems/impact-6-final/D
 - TLX: TLX Pemrograman Kompetitif Dasar (Perkenalan Graf Section) - P1. Maze: https://tlx.toki.id/courses/competitive-1/chapters/09/problems/P1
+- TLX: TLX Pemrograman Kompetitif Dasar (Perkenalan Graf Section) - Perkenalan Flood Fill: https://tlx.toki.id/courses/competitive-1/chapters/09/problems/B
 - TLX: TLX Pemrograman Kompetitif Dasar (Dynamic Programming Section) - Perkenalan Longest Common Subsequence: https://tlx.toki.id/courses/competitive-1/chapters/07/problems/D
 - CodeForces: Codeforces Round 479 (Div 3.) - Wrong Subtraction: https://codeforces.com/problemset/problem/977/A
 - CodeForces: Codeforces Round 485 (Div 2.) - Infinity Gauntlet: https://codeforces.com/problemset/problem/987/A
