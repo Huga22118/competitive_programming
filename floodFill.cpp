@@ -40,6 +40,7 @@ signed main(){
     ll N,M; cin>>M>>N;
     vector<string>grid;
     vector<vector<ll>> vis(N, vector<ll>(M,0));
+    vector<vector<ll>> vis2(N, vector<ll>(M,0));
     pair<ll,ll> k,b;
     for (ll i=0;i<N;i++){
         string s; cin>>s; grid.push_back(s);
@@ -50,7 +51,7 @@ signed main(){
             if (grid[i][j] == 'B')b.first = i, b.second = j;
         }
     }
-    ll cntK = ways(vis,N,M,grid,k), cntB = ways(vis,N,M,grid,b);
+    ll cntK = ways(vis,N,M,grid,k), cntB = ways(vis2,N,M,grid,b);
     if (cntK>cntB) cout << "K" << " " << abs(cntK-cntB);
     else if (cntK<cntB) cout << "B" << " " << abs(cntK-cntB);
     else cout << "SERI";

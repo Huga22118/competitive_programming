@@ -30,6 +30,7 @@ Berikut adalah kumpulan solusi kode yang ditulis oleh Huga Ghaisan Syahputra:
 - TLX: OSN-P Informatika 2024 - Berbagi Banyak Candil: https://tlx.toki.id/problems/osnp-2024/B
 - TLX: OSN Semi-Final Informatika 2025 - Gulali 17-an: https://tlx.toki.id/problems/osn-2025-semifinal/A
 - TLX: Singapore National Olympiad in Informatics 2025 Qualification Round - Snacks: https://tlx.toki.id/problems/sg-noi-2025-qual/C
+- TLX: Singapore National Olympiad in Informatics 2026 Qualification Round - Hungry Cats: https://tlx.toki.id/problems/sg-noi-2026-qual/B
 - TLX: Schematics ITS 2023 Penyisihan Junior: Legenda Schematics: https://tlx.toki.id/problems/schematics-2023-npc-junior-penyisihan/F
 - SPOJ: SPOJ - Aggresive Cows: https://www.spoj.com/problems/AGGRCOW/
 - TLX: BNPHCS 2022 Penyisihan - Djo, Djo, dan Toserba: https://tlx.toki.id/problems/bnpchs-2022-penyisihan/D
