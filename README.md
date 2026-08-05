@@ -4,8 +4,8 @@ Pemrograman kompetitif adalah olahraga pikiran atau kompetisi di mana para peser
 # Solutions List:
 Berikut adalah kumpulan solusi kode yang ditulis oleh Huga Ghaisan Syahputra: 
 
-- OSN-P Informatika 2026 (unpublished) - Kotak Bebek
-- OSN-P Informatika 2026 (unpublished) - Lagi-lagi Berbagi Candil (lowk forgot the name)
+- TLX: OSN-P Informatika 2026 - Kotak Bebek: https://tlx.toki.id/problems/osnp-2026/A
+- TLX: OSN-P Informatika 2026 - Lagi-lagi Berbagi Candil: https://tlx.toki.id/problems/osnp-2026/B
 - AtCoder: abc174 - Logs: https://atcoder.jp/contests/abc174/tasks/abc174_e
 - AtCoder: abc424 - Perfect: https://atcoder.jp/contests/abc424/tasks/abc424_b
 - AtCoder: dp: Educational DP Contest - Frog 1: https://atcoder.jp/contests/dp/tasks/dp_a
