@@ -4,6 +4,7 @@ Pemrograman kompetitif adalah olahraga pikiran atau kompetisi di mana para peser
 # Solutions List:
 Berikut adalah kumpulan solusi kode yang ditulis oleh Huga Ghaisan Syahputra: 
 
+- CSES: CSES Problem Set (Range Queries Section) - Dynamic Range Sum Queries: https://cses.fi/problemset/task/1648
 - TLX: OSN-P Informatika 2026 - Kotak Bebek: https://tlx.toki.id/problems/osnp-2026/A
 - TLX: OSN-P Informatika 2026 - Lagi-lagi Berbagi Candil: https://tlx.toki.id/problems/osnp-2026/B
 - AtCoder: abc174 - Logs: https://atcoder.jp/contests/abc174/tasks/abc174_e
